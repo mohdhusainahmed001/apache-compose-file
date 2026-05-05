@@ -1,0 +1,9 @@
+services :
+  apche:
+    image: httpd:latest
+    container_name: apache_container
+    ports:
+     - "3000:80" 
+    restart: always
+    volumes:
+     - ./html:/usr/local/apache2/htdocs/               
